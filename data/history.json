@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "totalQuizzes": 1,
+  "lastRunDate": "2026-06-16",
+  "questions": [
+    {"id": "q-0001", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N dogs then M more how many in all", "stem": "You see 4 dogs at the park. Then 3 more dogs come to play. How many dogs are there in all?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0002", "date": "2026-06-16", "subject": "ELA", "standard": "RF.1.2", "concept": "rhyming words", "type": "multiple_choice", "fingerprint": "ela|rf.1.2|which word rhymes with W", "stem": "Which word rhymes with 'cat'?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0003", "date": "2026-06-16", "subject": "Math", "standard": "1.NBT.A.1", "concept": "counting sequence (after a number)", "type": "open_ended", "fingerprint": "math|1.nbt.a.1|what number comes after N", "stem": "What number comes right after 16?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0004", "date": "2026-06-16", "subject": "ELA", "standard": "RF.1.2", "concept": "initial phoneme isolation", "type": "open_ended", "fingerprint": "ela|rf.1.2|what sound does word W start with", "stem": "What sound does the word 'sun' start with?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0005", "date": "2026-06-16", "subject": "Math", "standard": "1.G.A.1", "concept": "shape attributes (sides)", "type": "multiple_choice", "fingerprint": "math|1.g.a.1|which shape has N sides", "stem": "Which shape has exactly 3 sides?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0006", "date": "2026-06-16", "subject": "ELA", "standard": "L.1.1", "concept": "regular plural nouns", "type": "multiple_choice", "fingerprint": "ela|l.1.1|one X now two ___", "stem": "There is one cat. Now there are two of them. We say two ___.", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0007", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.D.7", "concept": "true/false equation (equal sign)", "type": "true_false", "fingerprint": "math|1.oa.d.7|is A + B = C true or false", "stem": "Is this true or false? 5 + 2 = 8", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0008", "date": "2026-06-16", "subject": "Science", "standard": "1-LS1-1", "concept": "external parts help survival", "type": "open_ended", "fingerprint": "science|1-ls1-1|name body part animal uses to ACTION", "stem": "Name one body part a bird uses to fly.", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0009", "date": "2026-06-16", "subject": "Science", "standard": "1-LS3-1", "concept": "offspring resemble parents", "type": "true_false", "fingerprint": "science|1-ls3-1|baby animal grows to look like parent", "stem": "A baby kitten grows up to look like a cat, not a dog.", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"}
+  ],
+  "concepts": {
+    "1.OA.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.NBT.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.G.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.OA.D.7": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "RF.1.2": {"timesCovered": 2, "lastCovered": "2026-06-16"},
+    "L.1.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1-LS1-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1-LS3-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "community-helpers": {"timesCovered": 1, "lastCovered": "2026-06-16"}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_comment": "Tunables for the first-grade-quiz skill. Edit freely.",
+  "child": {
+    "gradeEntering": 1,
+    "startMonth": "2026-08",
+    "timezone": "America/Chicago"
+  },
+  "questionsPerNight": 10,
+  "subjectMix": {
+    "Math": [3, 4],
+    "ELA": [3, 3],
+    "Science": [2, 2],
+    "Social Studies": [1, 2]
+  },
+  "typeRequirements": {
+    "true_false_min": 1,
+    "multiple_choice_min": 1,
+    "open_ended_min": 1
+  },
+  "spacedReviewRatio": 0.3,
+  "noRepeatWindowDays": 21,
+  "spacedReviewIntervalsDays": [1, 3, 7, 16],
+  "candidatePoolSize": 22
+}
