@@ -1,0 +1,188 @@
+{
+  "totalQuizzes": 1,
+  "lastRunDate": "2026-06-17",
+  "questions": [
+    {
+      "id": "2026-06-17-01",
+      "date": "2026-06-17",
+      "subject": "ELA",
+      "standard": "RF.1.2",
+      "concept": "rhyming words",
+      "type": "multiple_choice",
+      "fingerprint": "which word rhymes with [word]",
+      "stem": "Which word rhymes with \"cat\"?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-02",
+      "date": "2026-06-17",
+      "subject": "Math",
+      "standard": "1.OA.A.1",
+      "concept": "addition within 10 (word problem)",
+      "type": "multiple_choice",
+      "fingerprint": "addition word problem within 10 apples",
+      "stem": "Lily has 2 red apples 🍎 and 3 green apples. How many apples does she have in all?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-03",
+      "date": "2026-06-17",
+      "subject": "ELA",
+      "standard": "L.1.1",
+      "concept": "plural nouns",
+      "type": "open_ended",
+      "fingerprint": "one [noun] two blank plural",
+      "stem": "One cat, two ___. What word fills the blank?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-04",
+      "date": "2026-06-17",
+      "subject": "Science",
+      "standard": "1-LS1-1",
+      "concept": "animal external parts help survival (wings for flying)",
+      "type": "open_ended",
+      "fingerprint": "body part birds use to fly",
+      "stem": "🐦 What body part do birds use to fly?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-05",
+      "date": "2026-06-17",
+      "subject": "Social Studies",
+      "standard": "Economics",
+      "concept": "needs vs wants",
+      "type": "multiple_choice",
+      "fingerprint": "which is a need stay alive healthy",
+      "stem": "Which one is something you NEED to stay alive and healthy?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-06",
+      "date": "2026-06-17",
+      "subject": "Math",
+      "standard": "1.OA.C.6",
+      "concept": "doubles addition",
+      "type": "open_ended",
+      "fingerprint": "doubles addition [n] plus [n] word problem",
+      "stem": "🐝 There are 4 bees on a flower and 4 more land on it. How many bees are there now?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-07",
+      "date": "2026-06-17",
+      "subject": "Math",
+      "standard": "1.OA.D.7",
+      "concept": "true/false equation (false case, left-side format)",
+      "type": "true_false",
+      "fingerprint": "true false equation [n] equals [a] plus [b] false",
+      "stem": "True or false: 7 = 4 + 4",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-08",
+      "date": "2026-06-17",
+      "subject": "ELA",
+      "standard": "RF.1.3",
+      "concept": "digraph sh",
+      "type": "multiple_choice",
+      "fingerprint": "two letters make sound start of [word] digraph sh",
+      "stem": "What two letters together make the sound at the start of \"ship\"?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-09",
+      "date": "2026-06-17",
+      "subject": "Science",
+      "standard": "1-PS4-1",
+      "concept": "sound is made by vibrating materials",
+      "type": "multiple_choice",
+      "fingerprint": "guitar string wiggles vibrates what do you hear sound",
+      "stem": "When you pluck a guitar string, it wiggles back and forth very fast. What do you hear?",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    },
+    {
+      "id": "2026-06-17-10",
+      "date": "2026-06-17",
+      "subject": "Social Studies",
+      "standard": "Geography",
+      "concept": "maps — land vs water",
+      "type": "true_false",
+      "fingerprint": "map blue parts show water",
+      "stem": "True or false: On a map, the blue parts usually show water.",
+      "timesAsked": 1,
+      "lastAsked": "2026-06-17"
+    }
+  ],
+  "concepts": {
+    "rhyming words": {
+      "subject": "ELA",
+      "standard": "RF.1.2",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "addition within 10 (word problem)": {
+      "subject": "Math",
+      "standard": "1.OA.A.1",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "plural nouns": {
+      "subject": "ELA",
+      "standard": "L.1.1",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "animal external parts help survival": {
+      "subject": "Science",
+      "standard": "1-LS1-1",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "needs vs wants": {
+      "subject": "Social Studies",
+      "standard": "Economics",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "doubles addition": {
+      "subject": "Math",
+      "standard": "1.OA.C.6",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "true/false equation": {
+      "subject": "Math",
+      "standard": "1.OA.D.7",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "digraph sh": {
+      "subject": "ELA",
+      "standard": "RF.1.3",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "sound is made by vibrating materials": {
+      "subject": "Science",
+      "standard": "1-PS4-1",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    },
+    "maps land vs water": {
+      "subject": "Social Studies",
+      "standard": "Geography",
+      "timesCovered": 1,
+      "lastCovered": "2026-06-17"
+    }
+  }
+}
