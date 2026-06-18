@@ -15,10 +15,21 @@
   "typeRequirements": {
     "true_false_min": 1,
     "multiple_choice_min": 1,
-    "open_ended_min": 1
+    "open_ended_min": 2
+  },
+  "difficulty": {
+    "targetLevel": 2,
+    "_comment_levels": "1=very easy warm-up, 2=solid grade-1, 3=stretching/challenge. Mix guideline by level.",
+    "levelMix": {
+      "1": 2,
+      "2": 6,
+      "3": 2
+    },
+    "_comment_mix": "Aim for roughly 2 easy openers/closers, 6 solid mid-difficulty, 2 stretch questions per night.",
+    "_note": "Bumped 2026-06-18: child acing all questions in runs 1-2; ramp up gradually."
   },
   "spacedReviewRatio": 0.3,
   "noRepeatWindowDays": 21,
   "spacedReviewIntervalsDays": [1, 3, 7, 16],
-  "candidatePoolSize": 22
+  "candidatePoolSize": 24
 }
