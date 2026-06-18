@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalQuizzes": 1,
-  "lastRunDate": "2026-06-16",
+  "totalQuizzes": 2,
+  "lastRunDate": "2026-06-18",
   "questions": [
     {"id": "q-0001", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N dogs then M more how many in all", "stem": "You see 4 dogs at the park. Then 3 more dogs come to play. How many dogs are there in all?", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0002", "date": "2026-06-16", "subject": "ELA", "standard": "RF.1.2", "concept": "rhyming words", "type": "multiple_choice", "fingerprint": "ela|rf.1.2|which word rhymes with W", "stem": "Which word rhymes with 'cat'?", "timesAsked": 1, "lastAsked": "2026-06-16"},
@@ -12,17 +12,34 @@
     {"id": "q-0007", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.D.7", "concept": "true/false equation (equal sign)", "type": "true_false", "fingerprint": "math|1.oa.d.7|is A + B = C true or false", "stem": "Is this true or false? 5 + 2 = 8", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0008", "date": "2026-06-16", "subject": "Science", "standard": "1-LS1-1", "concept": "external parts help survival", "type": "open_ended", "fingerprint": "science|1-ls1-1|name body part animal uses to ACTION", "stem": "Name one body part a bird uses to fly.", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0009", "date": "2026-06-16", "subject": "Science", "standard": "1-LS3-1", "concept": "offspring resemble parents", "type": "true_false", "fingerprint": "science|1-ls3-1|baby animal grows to look like parent", "stem": "A baby kitten grows up to look like a cat, not a dog.", "timesAsked": 1, "lastAsked": "2026-06-16"},
-    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"}
+    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0011", "date": "2026-06-18", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N crayons M more how many now", "stem": "Maya has 5 crayons. Her friend gives her 4 more. How many crayons does Maya have now?", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0012", "date": "2026-06-18", "subject": "ELA", "standard": "RF.1.3", "concept": "phonics — digraphs (sh)", "type": "multiple_choice", "fingerprint": "ela|rf.1.3|which word starts with digraph SOUND", "stem": "Which word starts with the 'sh' sound — Ship, Cat, or Run?", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0013", "date": "2026-06-18", "subject": "Math", "standard": "1.OA.C.6", "concept": "doubles addition facts", "type": "open_ended", "fingerprint": "math|1.oa.c.6|what is N + N doubles", "stem": "What is 4 + 4?", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0014", "date": "2026-06-18", "subject": "ELA", "standard": "L.1.1", "concept": "irregular plural nouns (y to ies)", "type": "multiple_choice", "fingerprint": "ela|l.1.1|one X two ___ irregular plural", "stem": "One puppy, two ___.", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0015", "date": "2026-06-18", "subject": "ELA", "standard": "L.1.5", "concept": "word sorting — categories", "type": "multiple_choice", "fingerprint": "ela|l.1.5|which of these is not a CATEGORY", "stem": "Which of these is NOT a fruit? Apple, banana, or chair?", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0016", "date": "2026-06-18", "subject": "Social Studies", "standard": "economics", "concept": "needs vs wants", "type": "multiple_choice", "fingerprint": "social|economics|which of these is a NEED not a want", "stem": "Which of these is something you NEED to stay alive? A toy, food, or a video game?", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0017", "date": "2026-06-18", "subject": "Math", "standard": "1.OA.D.7", "concept": "true/false equation (equal sign)", "type": "true_false", "fingerprint": "math|1.oa.d.7|is A + B = C true or false v2", "stem": "Is this true or false? 3 + 4 = 6", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0018", "date": "2026-06-18", "subject": "Science", "standard": "1-PS4-1", "concept": "sound is made by vibrating materials", "type": "multiple_choice", "fingerprint": "science|1-ps4-1|object ACTION makes sound string is ___", "stem": "When you pluck a guitar string and hear a sound, the string is ___.", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0019", "date": "2026-06-18", "subject": "Science", "standard": "1-PS4-2", "concept": "we need light to see objects", "type": "true_false", "fingerprint": "science|1-ps4-2|can you see in complete darkness", "stem": "True or false: You can see objects clearly in a completely dark room.", "timesAsked": 1, "lastAsked": "2026-06-18"},
+    {"id": "q-0020", "date": "2026-06-18", "subject": "Math", "standard": "1.G.A.3", "concept": "halves and quarters", "type": "multiple_choice", "fingerprint": "math|1.g.a.3|cut shape into N equal pieces each piece is", "stem": "If you cut a pizza into 2 equal pieces, each piece is called a ___.", "timesAsked": 1, "lastAsked": "2026-06-18"}
   ],
   "concepts": {
-    "1.OA.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.OA.A.1": {"timesCovered": 2, "lastCovered": "2026-06-18"},
     "1.NBT.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1.G.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "1.OA.D.7": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.OA.D.7": {"timesCovered": 2, "lastCovered": "2026-06-18"},
     "RF.1.2": {"timesCovered": 2, "lastCovered": "2026-06-16"},
-    "L.1.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "L.1.1": {"timesCovered": 2, "lastCovered": "2026-06-18"},
     "1-LS1-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1-LS3-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "community-helpers": {"timesCovered": 1, "lastCovered": "2026-06-16"}
+    "community-helpers": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "RF.1.3": {"timesCovered": 1, "lastCovered": "2026-06-18"},
+    "1.OA.C.6": {"timesCovered": 1, "lastCovered": "2026-06-18"},
+    "L.1.5": {"timesCovered": 1, "lastCovered": "2026-06-18"},
+    "economics": {"timesCovered": 1, "lastCovered": "2026-06-18"},
+    "1-PS4-1": {"timesCovered": 1, "lastCovered": "2026-06-18"},
+    "1-PS4-2": {"timesCovered": 1, "lastCovered": "2026-06-18"},
+    "1.G.A.3": {"timesCovered": 1, "lastCovered": "2026-06-18"}
   }
 }
