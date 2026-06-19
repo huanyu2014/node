@@ -74,6 +74,17 @@ Generate **~20–24 candidate questions** (about 2x the final count) following t
 coverage plan and the rules in `references/question-design.md`. Over-generating is
 required so the grader (step 6) has real choices to filter from.
 
+**Mandatory variety sweep before writing candidates:** scan the last 7 days of
+`history.json` and note every animal, object, character name, and sentence-opening
+pattern used. Actively avoid repeating any of them. Pick fresh scenarios
+(e.g. if apples appeared recently, use balloons or fossils; if a dog appeared,
+use a penguin or octopus).
+
+**Story-wrapped quota:** at least **8 of the 20–24 candidates** must use the
+narrative / story-wrapped format (mini scene + question). See `question-design.md`
+for examples. The story should introduce one real-world fact the child learns
+*through* answering, not just as decoration.
+
 For every candidate, produce this structure:
 
 ```json
@@ -98,6 +109,9 @@ For every candidate, produce this structure:
    `history.json.questions`. Drop any candidate that is the same item as one asked
    in the **last 21 days**, or that is a near-duplicate fingerprint of *any* prior
    question. Regenerate replacements if the pool drops below ~16.
+   Also drop any candidate that reuses the same animal, character, or core object
+   from any question in the **last 3 days** — surface variety matters as much as
+   concept variety.
 2. **Subject balance** (defaults; override from `config.json`): aim for roughly
    - Math: 3–4
    - ELA / Reading: 3
@@ -110,9 +124,17 @@ For every candidate, produce this structure:
 
 ### Step 5 — (Loop) self-check before grading
 
-Re-read the pool. If any candidate is ambiguous, has more than one defensible
-answer, uses words too advanced for a 6-year-old, or duplicates another candidate's
-concept, fix or replace it. Repeat until the pool is clean. Only then proceed.
+Re-read the pool. Fix or replace any candidate that:
+- Is ambiguous or has more than one defensible answer.
+- Uses words too advanced for a 6-year-old.
+- Duplicates another candidate's concept.
+- Feels like a worksheet (bare "5+3=?" with no story or context).
+- Reuses an animal, character, or scenario from the last 3 days.
+- Doesn't teach the child at least one real fact they likely don't already know.
+
+Also verify: at least 3 of the final candidates are story-wrapped and at least 2
+require a moment of real thought (not instant recall). Repeat until the pool is
+clean. Only then proceed.
 
 ### Step 6 — Grade and select with a separate agent
 
