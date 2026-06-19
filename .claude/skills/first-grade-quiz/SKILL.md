@@ -164,11 +164,18 @@ unless asked.
 
 ### Step 10 — Notify
 
-Send a **push notification** summarizing today's quiz (date, run number, subject
-counts, and a fun one-liner) so the parent gets it on their phone. Search for a
-push-notification tool (e.g. `PushNotification`) with `ToolSearch` and use it. If
-no push tool is available in this run, skip silently — the committed file in
-`quizzes/` is the reliable archive and primary deliverable.
+Construct the direct link to today's quiz file on GitHub:
+`https://github.com/huanyu2014/node/blob/main/quizzes/YYYY-MM-DD.md`
+(substitute the actual date).
+
+Send a **push notification** that includes:
+- Date, run number, and subject counts
+- A fun one-liner
+- The direct link to the quiz file (so the parent can tap to open it)
+
+Search for a push-notification tool (e.g. `PushNotification`) with `ToolSearch`
+and use it. If no push tool is available in this run, skip silently — the
+committed file in `quizzes/` is the reliable archive and primary deliverable.
 
 ---
 

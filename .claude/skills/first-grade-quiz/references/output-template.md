@@ -8,6 +8,8 @@ questions section answer-free; put all answers in the Answer Key.
 
 *Run #{N} · {phase} phase · Let's have fun and learn something before bed! 💤*
 
+🔗 [Open quiz](https://github.com/huanyu2014/node/blob/main/quizzes/YYYY-MM-DD.md)
+
 ## Questions
 
 1. **[Math · 1.OA.A.1]** {question text}
