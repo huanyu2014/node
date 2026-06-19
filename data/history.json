@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalQuizzes": 1,
-  "lastRunDate": "2026-06-16",
+  "totalQuizzes": 2,
+  "lastRunDate": "2026-06-19",
   "questions": [
     {"id": "q-0001", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N dogs then M more how many in all", "stem": "You see 4 dogs at the park. Then 3 more dogs come to play. How many dogs are there in all?", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0002", "date": "2026-06-16", "subject": "ELA", "standard": "RF.1.2", "concept": "rhyming words", "type": "multiple_choice", "fingerprint": "ela|rf.1.2|which word rhymes with W", "stem": "Which word rhymes with 'cat'?", "timesAsked": 1, "lastAsked": "2026-06-16"},
@@ -12,17 +12,33 @@
     {"id": "q-0007", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.D.7", "concept": "true/false equation (equal sign)", "type": "true_false", "fingerprint": "math|1.oa.d.7|is A + B = C true or false", "stem": "Is this true or false? 5 + 2 = 8", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0008", "date": "2026-06-16", "subject": "Science", "standard": "1-LS1-1", "concept": "external parts help survival", "type": "open_ended", "fingerprint": "science|1-ls1-1|name body part animal uses to ACTION", "stem": "Name one body part a bird uses to fly.", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0009", "date": "2026-06-16", "subject": "Science", "standard": "1-LS3-1", "concept": "offspring resemble parents", "type": "true_false", "fingerprint": "science|1-ls3-1|baby animal grows to look like parent", "stem": "A baby kitten grows up to look like a cat, not a dog.", "timesAsked": 1, "lastAsked": "2026-06-16"},
-    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"}
+    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0011", "date": "2026-06-19", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps when sick check-up", "stem": "Who helps you when you are sick or hurt and need a check-up?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0012", "date": "2026-06-19", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N apples then M more how many in all", "stem": "You have 5 apples in a bowl. Your mom puts in 4 more. How many apples are there now?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0013", "date": "2026-06-19", "subject": "ELA", "standard": "RF.1.2", "concept": "final phoneme isolation", "type": "open_ended", "fingerprint": "ela|rf.1.2|what sound does word W end with", "stem": "What sound does the word 'hop' END with?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0014", "date": "2026-06-19", "subject": "Science", "standard": "1-ESS1-1", "concept": "stars visible at night not day", "type": "true_false", "fingerprint": "science|1-ess1-1|do we see stars during the day true or false", "stem": "True or false: We can usually see stars shining in the sky during the daytime.", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0015", "date": "2026-06-19", "subject": "ELA", "standard": "RF.1.3", "concept": "digraph sh", "type": "multiple_choice", "fingerprint": "ela|rf.1.3|which word starts with sh sound", "stem": "The letters S and H together make a special 'sh' sound — like saying 'shhh!' Which word starts with the 'sh' sound?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0016", "date": "2026-06-19", "subject": "Math", "standard": "1.OA.C.6", "concept": "doubles facts within 10", "type": "multiple_choice", "fingerprint": "math|1.oa.c.6|N cars plus N cars doubles how many together", "stem": "You have 4 toy cars and your friend also has 4 toy cars. How many toy cars do you have together?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0017", "date": "2026-06-19", "subject": "Math", "standard": "1.G.A.3", "concept": "partitioning into halves", "type": "multiple_choice", "fingerprint": "math|1.g.a.3|cut pizza into 2 equal pieces what is each called", "stem": "If you cut a pizza into 2 equal pieces, what do we call each piece?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0018", "date": "2026-06-19", "subject": "Math", "standard": "1.G.A.3", "concept": "partitioning into fourths/quarters", "type": "true_false", "fingerprint": "math|1.g.a.3|cut cookie into 4 equal pieces quarter true or false", "stem": "If you cut a cookie into 4 equal pieces, each piece is called a quarter (or a fourth). True or false?", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0019", "date": "2026-06-19", "subject": "Science", "standard": "1-PS4-1", "concept": "vibration makes sound", "type": "true_false", "fingerprint": "science|1-ps4-1|do things that vibrate make sound true or false", "stem": "When you tap a drum, the drum skin wiggles back and forth very fast. True or false: Things that vibrate (wiggle back and forth) make sounds.", "timesAsked": 1, "lastAsked": "2026-06-19"},
+    {"id": "q-0020", "date": "2026-06-19", "subject": "ELA", "standard": "L.1.2", "concept": "capitalization of proper names", "type": "multiple_choice", "fingerprint": "ela|l.1.2|which is correct way to write a person name capitalized", "stem": "Which is the CORRECT way to write a person's name?", "timesAsked": 1, "lastAsked": "2026-06-19"}
   ],
   "concepts": {
-    "1.OA.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.OA.A.1": {"timesCovered": 2, "lastCovered": "2026-06-19"},
     "1.NBT.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1.G.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1.OA.D.7": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "RF.1.2": {"timesCovered": 2, "lastCovered": "2026-06-16"},
+    "RF.1.2": {"timesCovered": 3, "lastCovered": "2026-06-19"},
     "L.1.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1-LS1-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1-LS3-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "community-helpers": {"timesCovered": 1, "lastCovered": "2026-06-16"}
+    "community-helpers": {"timesCovered": 2, "lastCovered": "2026-06-19"},
+    "1-ESS1-1": {"timesCovered": 1, "lastCovered": "2026-06-19"},
+    "RF.1.3": {"timesCovered": 1, "lastCovered": "2026-06-19"},
+    "1.OA.C.6": {"timesCovered": 1, "lastCovered": "2026-06-19"},
+    "1.G.A.3": {"timesCovered": 1, "lastCovered": "2026-06-19"},
+    "1-PS4-1": {"timesCovered": 1, "lastCovered": "2026-06-19"},
+    "L.1.2": {"timesCovered": 1, "lastCovered": "2026-06-19"}
   }
 }
