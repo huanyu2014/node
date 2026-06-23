@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "totalQuizzes": 1,
-  "lastRunDate": "2026-06-16",
+  "totalQuizzes": 2,
+  "lastRunDate": "2026-06-23",
   "questions": [
     {"id": "q-0001", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N dogs then M more how many in all", "stem": "You see 4 dogs at the park. Then 3 more dogs come to play. How many dogs are there in all?", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0002", "date": "2026-06-16", "subject": "ELA", "standard": "RF.1.2", "concept": "rhyming words", "type": "multiple_choice", "fingerprint": "ela|rf.1.2|which word rhymes with W", "stem": "Which word rhymes with 'cat'?", "timesAsked": 1, "lastAsked": "2026-06-16"},
@@ -12,17 +12,34 @@
     {"id": "q-0007", "date": "2026-06-16", "subject": "Math", "standard": "1.OA.D.7", "concept": "true/false equation (equal sign)", "type": "true_false", "fingerprint": "math|1.oa.d.7|is A + B = C true or false", "stem": "Is this true or false? 5 + 2 = 8", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0008", "date": "2026-06-16", "subject": "Science", "standard": "1-LS1-1", "concept": "external parts help survival", "type": "open_ended", "fingerprint": "science|1-ls1-1|name body part animal uses to ACTION", "stem": "Name one body part a bird uses to fly.", "timesAsked": 1, "lastAsked": "2026-06-16"},
     {"id": "q-0009", "date": "2026-06-16", "subject": "Science", "standard": "1-LS3-1", "concept": "offspring resemble parents", "type": "true_false", "fingerprint": "science|1-ls3-1|baby animal grows to look like parent", "stem": "A baby kitten grows up to look like a cat, not a dog.", "timesAsked": 1, "lastAsked": "2026-06-16"},
-    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"}
+    {"id": "q-0010", "date": "2026-06-16", "subject": "Social Studies", "standard": "community-helpers", "concept": "community helpers and jobs", "type": "multiple_choice", "fingerprint": "social|community-helpers|who helps with JOB", "stem": "Who helps put out fires and keeps people safe?", "timesAsked": 1, "lastAsked": "2026-06-16"},
+    {"id": "q-0011", "date": "2026-06-23", "subject": "ELA", "standard": "L.1.5", "concept": "sort words into categories (animals vs. foods)", "type": "multiple_choice", "fingerprint": "ela|l.1.5|which word belongs in animals group", "stem": "Which word belongs in the ANIMALS group? 🐾", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0012", "date": "2026-06-23", "subject": "Math", "standard": "1.OA.A.1", "concept": "addition within 20 (word problem)", "type": "multiple_choice", "fingerprint": "math|1.oa.a.1|N red M green how many in all", "stem": "You have 5 red apples and 4 green apples. How many apples do you have in all? 🍎", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0013", "date": "2026-06-23", "subject": "Math", "standard": "1.G.A.3", "concept": "equal shares — halves", "type": "open_ended", "fingerprint": "math|1.g.a.3|cut into 2 equal pieces each called", "stem": "If you cut a pizza into 2 equal pieces, each piece is called a ___.", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0014", "date": "2026-06-23", "subject": "Math", "standard": "1.OA.D.8", "concept": "unknown number in an equation", "type": "open_ended", "fingerprint": "math|1.oa.d.8|A + blank = B what number", "stem": "3 + ___ = 7. What number fills the blank? 🌟", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0015", "date": "2026-06-23", "subject": "ELA", "standard": "RF.1.3", "concept": "digraphs (sh, ch, th)", "type": "multiple_choice", "fingerprint": "ela|rf.1.3|which two letters make sound at start of word W", "stem": "Which two letters make the sound at the start of 'ship'? ⛵", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0016", "date": "2026-06-23", "subject": "ELA", "standard": "RF.1.2", "concept": "blend phonemes to make a word", "type": "open_ended", "fingerprint": "ela|rf.1.2|blend sounds X Y Z what word do they make", "stem": "I say three sounds: /d/ /o/ /g/. Blend them together — what word do they make? 🐶", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0017", "date": "2026-06-23", "subject": "Science", "standard": "1-LS1-1", "concept": "external parts help animals survive (fins)", "type": "multiple_choice", "fingerprint": "science|1-ls1-1|fish uses body part to swim", "stem": "A fish uses its ___ to swim through the water. 🐟", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0018", "date": "2026-06-23", "subject": "Social Studies", "standard": "economics", "concept": "needs vs. wants", "type": "multiple_choice", "fingerprint": "social|economics|which is a need to stay alive and healthy", "stem": "Which one is something people NEED to stay alive and healthy? 🏠", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0019", "date": "2026-06-23", "subject": "Science", "standard": "1-ESS1-1", "concept": "stars and moon visible at night", "type": "multiple_choice", "fingerprint": "science|1-ess1-1|when can you see moon and stars", "stem": "When can you see the moon and stars? 🌙⭐", "timesAsked": 1, "lastAsked": "2026-06-23"},
+    {"id": "q-0020", "date": "2026-06-23", "subject": "Social Studies", "standard": "civics", "concept": "being a good citizen (sharing and kindness)", "type": "true_false", "fingerprint": "social|civics|sharing with friend is way to be good citizen", "stem": "Sharing your crayons with a friend is a way to be a good citizen — true or false? 🖍️", "timesAsked": 1, "lastAsked": "2026-06-23"}
   ],
   "concepts": {
-    "1.OA.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1.OA.A.1": {"timesCovered": 2, "lastCovered": "2026-06-23"},
     "1.NBT.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1.G.A.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
     "1.OA.D.7": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "RF.1.2": {"timesCovered": 2, "lastCovered": "2026-06-16"},
+    "RF.1.2": {"timesCovered": 3, "lastCovered": "2026-06-23"},
     "L.1.1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "1-LS1-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "1-LS1-1": {"timesCovered": 2, "lastCovered": "2026-06-23"},
     "1-LS3-1": {"timesCovered": 1, "lastCovered": "2026-06-16"},
-    "community-helpers": {"timesCovered": 1, "lastCovered": "2026-06-16"}
+    "community-helpers": {"timesCovered": 1, "lastCovered": "2026-06-16"},
+    "L.1.5": {"timesCovered": 1, "lastCovered": "2026-06-23"},
+    "1.G.A.3": {"timesCovered": 1, "lastCovered": "2026-06-23"},
+    "1.OA.D.8": {"timesCovered": 1, "lastCovered": "2026-06-23"},
+    "RF.1.3": {"timesCovered": 1, "lastCovered": "2026-06-23"},
+    "1-ESS1-1": {"timesCovered": 1, "lastCovered": "2026-06-23"},
+    "economics": {"timesCovered": 1, "lastCovered": "2026-06-23"},
+    "civics": {"timesCovered": 1, "lastCovered": "2026-06-23"}
   }
 }
